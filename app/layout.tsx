@@ -19,7 +19,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: `${portfolioData.personal.name} // [OPERATOR_CONSOLE]`,
+  title: `${portfolioData.personal.name} | [Developer]`,
   description: `${portfolioData.personal.bio} // SYSTEM CLASSIFICATION: SOFTWARE ENGINEER`,
   keywords: [
     "Manujana",
