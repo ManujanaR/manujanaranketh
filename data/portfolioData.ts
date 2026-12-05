@@ -82,7 +82,7 @@ export const portfolioData: PortfolioData = {
     category: "Full-Stack",
     tags: ["Next.js", "React", "TypeScript", "FastAPI", "Python", "Supabase", "PostgreSQL", "Google Drive API", "Vercel"],
     liveUrl: "https://taxeaselk.vercel.app",
-    githubUrl: "https://github.com/mrmanujana-spec/Infoschol-TaxEaseLk-Backend-new-logic",
+    githubUrl: "https://github.com/ManujanaR/Taxeaselk-dev",
     highlights: [
       "Engineered dual specialized dashboards for Business Clients (/dashboard) and Certified Auditors (/auditor-dashboard).",
       "Architected relational PostgreSQL database schema with custom UUID integrity, role-based row security, and status tracking in Supabase.",
@@ -107,7 +107,7 @@ export const portfolioData: PortfolioData = {
       featured: false,
       category: "Backend",
       tags: ["FastAPI", "Python", "Supabase", "Pydantic", "Uvicorn"],
-      githubUrl: "https://github.com/mrmanujana-spec/Infoschol-TaxEaseLk-Backend-new-logic",
+      githubUrl: "https://github.com/ManujanaR/Taxeaselk-dev",
       highlights: [
         "Structured modular routes for notifications, discussions, and company audit registries.",
         "Secure environment configuration and error-handling pipelines.",
