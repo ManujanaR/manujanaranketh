@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Copy, ExternalLink, Github, Linkedin, Mail, MessageSquare, Send, Terminal, Radio } from "lucide-react";
+import { Check, Copy, ExternalLink, Github, Linkedin, MessageSquare, Send, Terminal, Radio } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function Contact() {
@@ -14,10 +14,14 @@ export default function Contact() {
     message: "",
   });
 
-  const handleCopy = () => {
-    navigator.clipboard.writeText(portfolioData.personal.email);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(portfolioData.personal.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
   };
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -172,11 +176,12 @@ export default function Contact() {
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
+                    <label htmlFor="contact-name" className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
                       // IDENTIFIER: SENDER_NAME
                     </label>
                     <input
                       type="text"
+                      id="contact-name"
                       required
                       placeholder="e.g. Alex Mercer"
                       value={formData.name}
@@ -185,11 +190,12 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
+                    <label htmlFor="contact-email" className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
                       // ADDRESS: RETURN_EMAIL
                     </label>
                     <input
                       type="email"
+                      id="contact-email"
                       required
                       placeholder="e.g. alex@enterprise.com"
                       value={formData.email}
@@ -200,11 +206,12 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
+                  <label htmlFor="contact-subject" className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
                     // HEADER: SUBJECT_LINE
                   </label>
                   <input
                     type="text"
+                    id="contact-subject"
                     required
                     placeholder="e.g. Collaboration Proposal / Job Inquiry"
                     value={formData.subject}
@@ -214,10 +221,11 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
+                  <label htmlFor="contact-message" className="block font-mono text-[10px] text-cyan-400/80 uppercase tracking-wider mb-1.5">
                     // PAYLOAD: TRANSMISSION_BODY
                   </label>
                   <textarea
+                    id="contact-message"
                     rows={4}
                     required
                     placeholder="Enter message text for operator review..."

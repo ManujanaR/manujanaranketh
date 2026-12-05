@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, useCallback } from "react";
 import * as THREE from "three";
-import { Sparkles, Palette, RefreshCw } from "lucide-react";
+import { Palette, RefreshCw } from "lucide-react";
 
 export default function ParticleHead() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -26,6 +26,12 @@ export default function ParticleHead() {
   useEffect(() => {
     if (!containerRef.current) return;
     const container = containerRef.current;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let isVisible = true;
+    const observer = new IntersectionObserver(([entry]) => {
+      isVisible = entry.isIntersecting;
+    });
+    observer.observe(container);
 
     // 1. Scene, Camera, Renderer
     const scene = new THREE.Scene();
@@ -68,7 +74,7 @@ export default function ParticleHead() {
 
     // 3. Load Sketch Image & Extract Stroke Coordinates
     const img = new Image();
-    img.src = "/avatar.jpg";
+    img.src = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/avatar.jpg`;
     img.crossOrigin = "anonymous";
 
     let particleSystem: THREE.Points | null = null;
@@ -279,6 +285,11 @@ export default function ParticleHead() {
 
       particleSystem = new THREE.Points(geometry, material);
       scene.add(particleSystem);
+      if (reducedMotion) {
+        currentPositions.set(homePositions);
+        geometry.attributes.position.needsUpdate = true;
+        renderer.render(scene, camera);
+      }
       setIsLoaded(true);
     };
 
@@ -321,6 +332,7 @@ export default function ParticleHead() {
 
     const animate = () => {
       animationFrameId = requestAnimationFrame(animate);
+      if (!isVisible || reducedMotion) return;
       const elapsedTime = clock.getElapsedTime();
       const now = performance.now();
       const flowElapsed = (now - flowStartTime) / 1000; // seconds
@@ -451,6 +463,7 @@ export default function ParticleHead() {
       container.removeEventListener("touchmove", onTouchMove);
       container.removeEventListener("touchend", handlePointerLeave);
       window.removeEventListener("resize", handleResize);
+      observer.disconnect();
       cancelAnimationFrame(animationFrameId);
 
       if (geometry) geometry.dispose();

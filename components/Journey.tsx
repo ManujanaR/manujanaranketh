@@ -1,6 +1,4 @@
-"use client";
-
-import { Calendar, Terminal, CheckCircle2, Shield } from "lucide-react";
+import { Terminal } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function Journey() {

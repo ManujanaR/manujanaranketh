@@ -1,17 +1,21 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, Check, Copy, ExternalLink, Github, Linkedin, Terminal, ShieldAlert, Cpu } from "lucide-react";
+import { ArrowRight, Check, Copy, ExternalLink, Github, Linkedin } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 import ParticleHead from "@/components/ParticleHead";
 
 export default function Hero() {
   const [copied, setCopied] = useState(false);
 
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(portfolioData.personal.email);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(portfolioData.personal.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
   };
 
   return (

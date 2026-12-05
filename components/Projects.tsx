@@ -1,6 +1,4 @@
-"use client";
-
-import { ExternalLink, FolderGit2, Github, Terminal, ArrowUpRight } from "lucide-react";
+import { ExternalLink, FolderGit2, Github } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function Projects() {

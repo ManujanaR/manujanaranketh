@@ -1,6 +1,4 @@
-"use client";
-
-import { Code2, Cpu, Database, Wrench, Terminal, Shield } from "lucide-react";
+import { Code2, Cpu, Database, Wrench, Terminal } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function Skills() {

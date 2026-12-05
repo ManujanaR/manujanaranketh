@@ -107,11 +107,13 @@ export default function Navbar() {
           </div>
 
           {/* Mobile menu trigger */}
-          <div className="flex md:hidden">
+          <div className="flex lg:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 text-cyan-400 hover:bg-cyan-950/30 border border-cyan-500/30"
               aria-label="Toggle Navigation Console"
+              aria-expanded={isOpen}
+              aria-controls="mobile-navigation"
             >
               {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -121,7 +123,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {isOpen && (
-        <div className="md:hidden bg-[#050912] border-t border-cyan-500/20 px-4 py-4 space-y-2 font-mono">
+        <div id="mobile-navigation" className="lg:hidden bg-[#050912] border-t border-cyan-500/20 px-4 py-4 space-y-2 font-mono">
           {navLinks.map((link) => (
             <a
               key={link.label}

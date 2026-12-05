@@ -1,6 +1,4 @@
-"use client";
-
-import { ExternalLink, Github, Layers, ShieldCheck, Database, Cloud, Cpu, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ExternalLink, Github, Layers, ShieldCheck, Database, Cloud, Cpu, CheckCircle2 } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 
 export default function FeaturedProject() {

@@ -3,7 +3,6 @@
 import { useEffect, useState, useRef } from "react";
 
 export default function CustomCursor() {
-  const [isTouch, setIsTouch] = useState(true);
   const [isVisible, setIsVisible] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
   const [isClicked, setIsClicked] = useState(false);
@@ -16,10 +15,8 @@ export default function CustomCursor() {
 
   useEffect(() => {
     if (window.matchMedia("(pointer: coarse)").matches) {
-      setIsTouch(true);
       return;
     }
-    setIsTouch(false);
 
     const onMouseMove = (e: MouseEvent) => {
       mousePos.current.x = e.clientX;
@@ -53,11 +50,11 @@ export default function CustomCursor() {
       reticlePos.current.y += (mousePos.current.y - reticlePos.current.y) * ease;
 
       if (dotRef.current) {
-        dotRef.current.style.transform = `translate3d(${mousePos.current.x}px, ${mousePos.current.y}px, 0)`;
+        dotRef.current.style.transform = `translate3d(${mousePos.current.x}px, ${mousePos.current.y}px, 0) translate(-50%, -50%)`;
       }
 
       if (reticleRef.current) {
-        reticleRef.current.style.transform = `translate3d(${reticlePos.current.x}px, ${reticlePos.current.y}px, 0)`;
+        reticleRef.current.style.transform = `translate3d(${reticlePos.current.x}px, ${reticlePos.current.y}px, 0) translate(-50%, -50%)`;
       }
 
       animationFrameId = requestAnimationFrame(updateCursor);
@@ -75,11 +72,9 @@ export default function CustomCursor() {
     };
   }, [isVisible]);
 
-  if (isTouch) return null;
-
   return (
     <div
-      className={`pointer-events-none fixed inset-0 z-[9999] transition-opacity duration-300 select-none ${
+      className={`hidden [@media(pointer:fine)]:block pointer-events-none fixed inset-0 z-[9999] transition-opacity duration-300 select-none ${
         isVisible ? "opacity-100" : "opacity-0"
       }`}
     >
