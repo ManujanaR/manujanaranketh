@@ -27,7 +27,7 @@ test("GitHub Pages export uses the repository base path", async () => {
   ]);
 
   assert.match(config, /output: "export"/);
-  assert.match(config, /GITHUB_ACTIONS \? "\/mr-portfolio" : ""/);
+  assert.match(config, /GITHUB_ACTIONS \? "\/manujanaranketh" : ""/);
   assert.match(particles, /NEXT_PUBLIC_BASE_PATH/);
   assert.match(workflow, /path: \.\/out/);
 });

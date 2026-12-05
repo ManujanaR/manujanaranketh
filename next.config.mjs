@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-const basePath = process.env.GITHUB_ACTIONS ? "/mr-portfolio" : "";
+const basePath = process.env.GITHUB_ACTIONS ? "/manujanaranketh" : "";
 
 const nextConfig = {
   reactStrictMode: true,

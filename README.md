@@ -2,7 +2,7 @@
 
 A responsive developer portfolio showcasing my projects, technical skills, and software engineering journey through an interactive cyber-HUD interface.
 
-[View Portfolio](https://manujanar.github.io/mr-portfolio/) · [GitHub](https://github.com/ManujanaR) · [LinkedIn](https://www.linkedin.com/in/manujana-ranketh-8b25913a0/) · [Email](mailto:mrmanujana@gmail.com)
+[View Portfolio](https://manujanar.github.io/manujanaranketh/) · [GitHub](https://github.com/ManujanaR) · [LinkedIn](https://www.linkedin.com/in/manujana-ranketh-8b25913a0/) · [Email](mailto:mrmanujana@gmail.com)
 
 ## Highlights
 
@@ -27,8 +27,8 @@ A responsive developer portfolio showcasing my projects, technical skills, and s
 Requirements: Node.js 22 and npm.
 
 ```bash
-git clone git@github.com:ManujanaR/mr-portfolio.git
-cd mr-portfolio
+git clone git@github.com:ManujanaR/manujanaranketh.git
+cd manujanaranketh
 npm install
 npm run dev
 ```
