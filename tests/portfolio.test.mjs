@@ -31,3 +31,18 @@ test("GitHub Pages export uses the repository base path", async () => {
   assert.match(particles, /NEXT_PUBLIC_BASE_PATH/);
   assert.match(workflow, /path: \.\/out/);
 });
+
+test("portfolio content is editable through Pages CMS", async () => {
+  const [content, cms] = await Promise.all([
+    read("data/portfolioData.json"),
+    read(".pages.yml"),
+  ]);
+
+  const portfolio = JSON.parse(content);
+
+  assert.equal(portfolio.otherProjects[1].githubUrl, "https://github.com/ManujanaR/manujanaranketh");
+  assert.match(cms, /path: data\/portfolioData\.json/);
+  assert.match(cms, /name: otherProjects/);
+  assert.match(cms, /name: skillCategories/);
+  assert.match(cms, /name: journey/);
+});

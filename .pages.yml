@@ -1,0 +1,105 @@
+content:
+  - name: portfolio
+    label: Portfolio content
+    type: file
+    path: data/portfolioData.json
+    operations: false
+    fields:
+      - name: personal
+        label: Personal details
+        type: object
+        required: true
+        fields:
+          - { name: name, label: Full name, type: string, required: true }
+          - { name: preferredName, label: Preferred name, type: string, required: true }
+          - { name: headline, type: string, required: true }
+          - { name: bio, type: text, required: true }
+          - { name: location, type: string, required: true }
+          - { name: email, type: string, required: true, pattern: '^[^@\s]+@[^@\s]+\.[^@\s]+$' }
+          - { name: github, label: GitHub URL, type: string, required: true, pattern: '^https://github\.com/.+$' }
+          - { name: linkedin, label: LinkedIn URL, type: string, required: true, pattern: '^https://(www\.)?linkedin\.com/.+$' }
+          - { name: availability, type: text, required: true }
+          - name: stats
+            label: Profile stats
+            type: object
+            list:
+              min: 1
+              collapsible: { collapsed: true, summary: '{label}: {value}' }
+            fields:
+              - { name: label, type: string, required: true }
+              - { name: value, type: string, required: true }
+      - name: featuredProject
+        label: Featured project
+        type: object
+        required: true
+        fields:
+          - { name: id, type: string, required: true, pattern: '^[a-z0-9-]+$' }
+          - { name: title, type: string, required: true }
+          - { name: tagline, type: string, required: true }
+          - { name: description, type: text, required: true }
+          - { name: featured, type: boolean, hidden: true }
+          - name: category
+            type: select
+            required: true
+            options: { values: [Full-Stack, Frontend, Backend, Mobile] }
+          - { name: tags, type: string, list: { min: 1 }, required: true }
+          - { name: liveUrl, label: Live URL, type: string, required: true, pattern: '^https://.+' }
+          - { name: githubUrl, label: GitHub URL, type: string, required: true, pattern: '^https://github\.com/.+$' }
+          - { name: highlights, type: text, list: { min: 1 }, required: true }
+          - name: architecture
+            type: object
+            required: true
+            fields:
+              - { name: frontend, type: text, required: true }
+              - { name: backend, type: text, required: true }
+              - { name: database, type: text, required: true }
+              - { name: storage, type: text, required: true }
+      - name: otherProjects
+        label: Other projects
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: id, type: string, required: true, pattern: '^[a-z0-9-]+$' }
+          - { name: title, type: string, required: true }
+          - { name: tagline, type: string, required: true }
+          - { name: description, type: text, required: true }
+          - { name: featured, type: boolean, hidden: true, default: false }
+          - name: category
+            type: select
+            required: true
+            options: { values: [Full-Stack, Frontend, Backend, Mobile] }
+          - { name: tags, type: string, list: { min: 1 }, required: true }
+          - { name: liveUrl, label: Live URL, type: string }
+          - { name: githubUrl, label: GitHub URL, type: string, pattern: '^https://github\.com/.+$' }
+          - { name: highlights, type: text, list: { min: 1 }, required: true }
+      - name: skillCategories
+        label: Skill categories
+        type: object
+        list:
+          min: 1
+          collapsible: { collapsed: true, summary: '{title}' }
+        fields:
+          - { name: title, type: string, required: true }
+          - { name: description, type: text, required: true }
+          - name: skills
+            type: object
+            list:
+              min: 1
+              collapsible: { collapsed: true, summary: '{name} — {level}' }
+            fields:
+              - { name: name, type: string, required: true }
+              - { name: level, type: string, required: true }
+              - { name: highlight, type: boolean, default: false }
+      - name: journey
+        label: Experience and journey
+        type: object
+        list:
+          min: 1
+          collapsible: { collapsed: true, summary: '{period} — {role}' }
+        fields:
+          - { name: period, type: string, required: true }
+          - { name: role, type: string, required: true }
+          - { name: organization, type: string, required: true }
+          - { name: description, type: text, required: true }
+          - { name: highlights, type: text, list: { min: 1 }, required: true }
