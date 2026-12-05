@@ -1,79 +1,103 @@
-# Manujana Ranketh - Developer Portfolio
+# Manujana Ranketh — Developer Portfolio
 
-A personal developer portfolio website built with **Next.js (App Router)**, **Tailwind CSS**, and **TypeScript**, specifically designed to showcase full-stack projects, architecture expertise, and technical skills.
+A responsive developer portfolio showcasing my projects, technical skills, and software engineering journey through an interactive cyber-HUD interface.
 
-## 🚀 Live Demo & Projects Featured
-- **Flagship Project:** [TaxEase LK](https://taxeaselk.vercel.app/) — Sri Lanka Tax Compliance & Auditor Platform
-- **GitHub Profile:** [@mrmanujana-spec](https://github.com/mrmanujana-spec)
-- **LinkedIn:** [Manujana Ranketh](https://www.linkedin.com/in/manujana-ranketh-8b25913a0/)
-- **Contact:** mrmanujana@gmail.com
+[View Portfolio](https://manujanar.github.io/mr-portfolio/) · [GitHub](https://github.com/ManujanaR) · [LinkedIn](https://www.linkedin.com/in/manujana-ranketh-8b25913a0/) · [Email](mailto:mrmanujana@gmail.com)
 
----
+## Highlights
 
-## 🛠️ How to Make Future Updates Easily
+- Interactive Three.js particle portrait
+- Responsive layouts for mobile, tablet, and desktop
+- Projects, skills, and experience driven by one data file
+- Accessible contact form with direct email composition
+- Reduced-motion support and optimized static assets
+- Automatic deployment to GitHub Pages
 
-All project descriptions, skill tags, links, and personal information are decoupled into a single configuration file:
-👉 **[`data/portfolioData.ts`](./data/portfolioData.ts)**
+## Tech Stack
 
-### 1. Adding a New Project
-Simply open `data/portfolioData.ts` and add a new item to `otherProjects`:
+- Next.js 16 and React 19
+- TypeScript
+- Tailwind CSS
+- Three.js
+- Lucide React
+- GitHub Actions and GitHub Pages
+
+## Getting Started
+
+Requirements: Node.js 22 and npm.
+
+```bash
+git clone git@github.com:ManujanaR/mr-portfolio.git
+cd mr-portfolio
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Available Commands
+
+```bash
+npm run dev      # Start the development server
+npm run build    # Create the static production export in out/
+npm run lint     # Run ESLint
+npm test         # Run smoke tests
+```
+
+## Updating Portfolio Content
+
+Portfolio text, links, projects, skills, and experience are stored in [`data/portfolioData.ts`](./data/portfolioData.ts).
+
+Add another project to `otherProjects`:
+
 ```ts
 {
-  id: "your-new-project",
-  title: "Project Title",
-  tagline: "Short 1-line impact statement",
-  description: "Detailed description of what you built and problem solved.",
+  id: "project-id",
+  title: "Project Name",
+  tagline: "One-line project summary",
+  description: "What the project does and why it matters.",
   featured: false,
-  category: "Full-Stack", // or "Frontend" | "Backend" | "Mobile"
+  category: "Full-Stack",
   tags: ["Next.js", "FastAPI", "PostgreSQL"],
-  liveUrl: "https://your-demo-url.com", // or omit if no live link
-  githubUrl: "https://github.com/mrmanujana-spec/your-repo",
+  liveUrl: "https://example.com",
+  githubUrl: "https://github.com/ManujanaR/project",
   highlights: [
-    "Key architectural achievement 1",
-    "Key architectural achievement 2"
-  ]
+    "A meaningful technical achievement",
+    "A measurable result or important feature",
+  ],
 }
 ```
-The new project card will automatically render in the **Projects** section with its category badge, links, and tags!
 
-### 2. Updating Skills or Experience
-In `data/portfolioData.ts`:
-- Update `skillCategories` to add or modify technical tools.
-- Update `journey` to record new internships, certifications, or roles.
+Use `skillCategories` to update skills and `journey` to update experience.
 
----
+## Deployment
 
-## 💻 Local Development
+The site is exported as static HTML, CSS, and JavaScript and deployed by [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml).
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+Every push to `main`:
 
-2. **Run the local development server:**
-   ```bash
-   npm run dev
-   ```
+1. Installs dependencies with `npm ci`.
+2. Builds the static site into `out/`.
+3. Uploads the output as a GitHub Pages artifact.
+4. Deploys it to GitHub Pages.
 
-3. **Open in browser:**
-   Open [http://localhost:3000](http://localhost:3000) to view your portfolio.
+GitHub Pages must be enabled under **Repository Settings → Pages → Source → GitHub Actions**.
 
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
+## Project Structure
 
----
+```text
+app/                    Next.js layout, page, and global styles
+components/             Portfolio sections and interactive UI
+data/portfolioData.ts   Portfolio content and TypeScript models
+public/                 Static assets
+tests/                  Dependency-free smoke tests
+.github/workflows/      GitHub Pages deployment
+```
 
-## 🌐 Deployment to Vercel
+## Contact
 
-1. Push this repository to GitHub:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio release"
-   git branch -M main
-   git remote add origin https://github.com/mrmanujana-spec/portfolio.git
-   git push -u origin main
-   ```
-2. Import the repository in [Vercel Dashboard](https://vercel.com) and click **Deploy**.
+Manujana Ranketh — Sri Lanka
+
+- Email: [mrmanujana@gmail.com](mailto:mrmanujana@gmail.com)
+- LinkedIn: [manujana-ranketh](https://www.linkedin.com/in/manujana-ranketh-8b25913a0/)
+- GitHub: [@ManujanaR](https://github.com/ManujanaR)
