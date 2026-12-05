@@ -6,14 +6,26 @@
     "bio": "Passionate software engineering student and aspiring full-stack developer. Currently at a beginner level across my tech stack, actively learning by building hands-on projects—exploring FastAPI & Python backend services, Supabase & PostgreSQL databases, and modern Next.js & React user interfaces.",
     "location": "Sri Lanka",
     "email": "mrmanujana@gmail.com",
-    "github": "https://github.com/mrmanujana-spec",
+    "github": "https://github.com/ManujanaR",
     "linkedin": "https://www.linkedin.com/in/manujana-ranketh-8b25913a0/",
     "availability": "🌱 Beginner Level Developer • Open to Internships, Junior Roles & Learning Opportunities",
     "stats": [
-      { "label": "Experience Level", "value": "Beginner Level" },
-      { "label": "Core Backend Stack", "value": "FastAPI & Python" },
-      { "label": "Core Frontend Stack", "value": "Next.js & React" },
-      { "label": "Database Engine", "value": "Supabase & Postgres" }
+      {
+        "label": "Experience Level",
+        "value": "Beginner Level"
+      },
+      {
+        "label": "Core Backend Stack",
+        "value": "FastAPI & Python"
+      },
+      {
+        "label": "Core Frontend Stack",
+        "value": "Next.js & React"
+      },
+      {
+        "label": "Database Engine",
+        "value": "Supabase & Postgres"
+      }
     ]
   },
   "featuredProject": {
@@ -23,7 +35,17 @@
     "description": "A specialized full-stack platform bridging Sri Lankan businesses and certified tax auditors. Built with role-based workflows, automated income tax filings, realtime audit activities, client-auditor discussions, and secure document verification.",
     "featured": true,
     "category": "Full-Stack",
-    "tags": ["Next.js", "React", "TypeScript", "FastAPI", "Python", "Supabase", "PostgreSQL", "Google Drive API", "Vercel"],
+    "tags": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "FastAPI",
+      "Python",
+      "Supabase",
+      "PostgreSQL",
+      "Google Drive API",
+      "Vercel"
+    ],
     "liveUrl": "https://taxeaselk.vercel.app",
     "githubUrl": "https://github.com/ManujanaR/Taxeaselk-dev",
     "highlights": [
@@ -48,7 +70,13 @@
       "description": "Modular backend architecture with clean separation of concerns across authentication, auditor invitations, discussions, notifications, and file syncing.",
       "featured": false,
       "category": "Backend",
-      "tags": ["FastAPI", "Python", "Supabase", "Pydantic", "Uvicorn"],
+      "tags": [
+        "FastAPI",
+        "Python",
+        "Supabase",
+        "Pydantic",
+        "Uvicorn"
+      ],
       "githubUrl": "https://github.com/ManujanaR/Taxeaselk-dev",
       "highlights": [
         "Structured modular routes for notifications, discussions, and company audit registries.",
@@ -63,7 +91,12 @@
       "description": "High-performance portfolio website built with clean modular architecture, customizable single-source data model, and fluid mobile-first layouts.",
       "featured": false,
       "category": "Frontend",
-      "tags": ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+      "tags": [
+        "Next.js",
+        "React",
+        "Tailwind CSS",
+        "TypeScript"
+      ],
       "liveUrl": "#",
       "githubUrl": "https://github.com/ManujanaR/manujanaranketh",
       "highlights": [
@@ -78,47 +111,139 @@
       "title": "Frontend Engineering",
       "description": "Developing responsive and modern interfaces at a beginner / foundational level",
       "skills": [
-        { "name": "Next.js (App Router)", "highlight": true, "level": "Beginner" },
-        { "name": "React.js", "highlight": true, "level": "Beginner" },
-        { "name": "TypeScript", "highlight": true, "level": "Beginner" },
-        { "name": "Tailwind CSS", "highlight": true, "level": "Beginner" },
-        { "name": "JavaScript (ES6+)", "level": "Beginner" },
-        { "name": "HTML5 / Modern CSS", "level": "Beginner" },
-        { "name": "Responsive UI/UX", "level": "Beginner" }
+        {
+          "name": "Next.js (App Router)",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "React.js",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "TypeScript",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Tailwind CSS",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "JavaScript (ES6+)",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "HTML5 / Modern CSS",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Responsive UI/UX",
+          "level": "Beginner",
+          "highlight": false
+        }
       ]
     },
     {
       "title": "Backend & Systems",
       "description": "Exploring backend architecture, REST APIs, and server logic at a beginner level",
       "skills": [
-        { "name": "FastAPI", "highlight": true, "level": "Beginner" },
-        { "name": "Python", "highlight": true, "level": "Beginner" },
-        { "name": "RESTful APIs", "highlight": true, "level": "Beginner" },
-        { "name": "Uvicorn", "level": "Beginner" },
-        { "name": "Authentication & Role RBAC", "level": "Beginner" },
-        { "name": "Microservice Logic", "level": "Beginner" }
+        {
+          "name": "FastAPI",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Python",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "RESTful APIs",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Uvicorn",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Authentication & Role RBAC",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Microservice Logic",
+          "level": "Beginner",
+          "highlight": false
+        }
       ]
     },
     {
       "title": "Database & Cloud Infrastructure",
       "description": "Learning relational data modeling, cloud setups, and secure deployments",
       "skills": [
-        { "name": "Supabase", "highlight": true, "level": "Beginner" },
-        { "name": "PostgreSQL", "highlight": true, "level": "Beginner" },
-        { "name": "Google Drive API", "level": "Beginner" },
-        { "name": "Vercel Deployment", "highlight": true, "level": "Beginner" },
-        { "name": "Environment & Secret Mgmt", "level": "Beginner" }
+        {
+          "name": "Supabase",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "PostgreSQL",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Google Drive API",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Vercel Deployment",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Environment & Secret Mgmt",
+          "level": "Beginner",
+          "highlight": false
+        }
       ]
     },
     {
       "title": "Developer Tools & Practices",
       "description": "Foundational workflows for source control, API testing, and documentation",
       "skills": [
-        { "name": "Git & GitHub", "highlight": true, "level": "Beginner" },
-        { "name": "VS Code", "level": "Beginner" },
-        { "name": "Postman API Testing", "level": "Beginner" },
-        { "name": "Agile & Team Reviews", "highlight": true, "level": "Beginner" },
-        { "name": "Technical Documentation", "level": "Beginner" }
+        {
+          "name": "Git & GitHub",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "VS Code",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Postman API Testing",
+          "level": "Beginner",
+          "highlight": false
+        },
+        {
+          "name": "Agile & Team Reviews",
+          "level": "Beginner",
+          "highlight": true
+        },
+        {
+          "name": "Technical Documentation",
+          "level": "Beginner",
+          "highlight": false
+        }
       ]
     }
   ],
