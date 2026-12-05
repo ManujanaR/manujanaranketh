@@ -124,7 +124,7 @@ export const portfolioData: PortfolioData = {
       category: "Frontend",
       tags: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
       liveUrl: "#",
-      githubUrl: "https://github.com/mrmanujana-spec",
+      githubUrl: "https://github.com/ManujanaR/manujanaranketh",
       highlights: [
         "Configured with decoupled single data source for instant project updates.",
         "Glassmorphism styling, subtle glow accents, and responsive layout.",
